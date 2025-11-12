@@ -1,0 +1,514 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.top-bar{
+    background-color: #dcdcdc;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.logo{
+    font-family: "Monsieur La Doulaise", coursive;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1;
+    margin: 0;
+    color:black;
+}
+
+.hero{
+    background-color: #fff;
+    text-align: center;
+    padding: 30px 20px 20px;
+    
+}
+
+.subtitle{
+    font-family:"Imbue", serif;
+    font-weight: 400;
+    font-size:38px;
+    letter-spacing: 0;
+    margin: 5px 0 10px;
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #111;
+    display: block;
+    padding: 10px 0;
+}
+
+.tagline{
+    font-family: "Inter", serif;
+    font-size: 18px;
+    font-style: italic;
+    color:#111;
+    margin-top: 15px;
+}
+
+.gallery{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 0;
+}
+
+/*intro*/
+.inro{
+    text-align: center;
+    background-color:#fff;
+    padding: 40px 20px;
+}
+
+.intro p{
+    font-family: "Inter", sans-serif;
+    font-style: italic;
+    font-size: 18px;
+    text-align: center;
+    color:#111;
+    line-height: 1.5;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    max-width: 800px;
+}
+
+/*featured stories*/
+.featured{
+    background-color:#dcdcdc;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.featured h2{
+    font-family: "Inter", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color:#111;
+}
+
+.stories{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+.stories a{
+    font-family: "Inter", sans-serif;
+    font-style: italic;
+    font-size: 20px;
+    color:#111;
+    text-decoration: none;
+    line-height: 1.4;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.stories a:hover{
+    color: #555;
+}
+
+/*editor`s note*/
+.editor-note{
+    background-color: #fff;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.editor-note h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color:#111;
+}
+
+.editor-note p{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    color:#111;
+    line-height: 1.6;
+}
+
+/* visual highlightss*/
+.visual-highlights{
+    background-color:#dcdcdc;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.visual-highlights h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color:#111;
+}
+
+
+/*artist row*/
+.artist-row{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+ 
+/*images*/
+.art{
+    flex: 0 0 390px;
+    /*flex:1;
+    max-width: 400px;*/
+}
+
+.art img{
+    width: 100%;
+    height: auto;
+}
+
+.art p{
+    font-family: "Inter", sans-serif;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+.art a{
+    color:#111;
+    text-decoration: underline;
+}
+
+.art a:hover {
+  color: #555;
+}
+
+.artist-name{
+    flex: 0 0 400px;
+    text-align: center;
+}
+
+.artist-name p{
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color:#111;
+    margin: 0;
+}
+
+/*subscribe section
+.subscribe-section{
+    background-color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.subscribe-text{
+    font-family: "Inter", sans-serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 600;
+    color:#111;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+*/
+/*subs form
+
+.subscribe-form{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 20px;
+}
+
+.subscribe-form input[type="email"]{
+    width: 400px;
+    padding: 16px 20px;
+    border: 1px solid #111;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    outline: none;
+}
+
+.subscribe-form button{
+    background-color:#dcdcdc;
+    border: none;
+    padding: 16px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+
+}
+
+*/
+
+/*CONTACT US FORM ver2.0 */
+.contact {
+    background-color: #fff;
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+       
+    
+}
+.contact h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #111;
+}
+.contact p {
+    font-family: "Inter", sans-serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 600;
+    color: #111;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    text-align: center;
+    white-space: nowrap;
+    
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    width: 400px;
+    padding: 16px 20px;
+    border: 1px solid #111;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    outline: none;
+    
+}
+
+/* Підсвічування */
+input.valid,
+textarea.valid {
+    border-color: green;
+}
+
+input.invalid,
+textarea.invalid {
+    border-color: red;
+}
+
+button {
+
+    background-color: #dcdcdc;
+    border: none;
+    width: 450px;
+    padding: 16px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+    
+}
+
+
+/* Повідомлення про помилки */
+#errorMessages {
+    margin-top: 10px;
+    list-style: disc;
+    color: red;
+    padding-left: 20px;
+}
+
+
+
+
+/*footer*/
+.footer{
+    background-color: #dcdcdc;
+    padding: 25px 40px;
+}
+
+.footer-content{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    position: relative;
+}
+
+.footer-logo{
+    font-family: "Monsieur La Doulaise", coursive;
+    font-weight: 400;
+    font-size: 50px;
+    color:#111;
+    margin: 0;
+    position: absolute;
+    left: 40px;
+    
+}
+
+.footer-content p{
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    color:#111;
+    margin: 0;
+    text-align: center;
+}
+
+/* burger menu*/
+.show-menu{
+    position: fixed;
+    top: 40px;
+    left: 35px;
+    font-size: 30px;
+    color:#111;
+    cursor: pointer;
+    z-index: 15;  /*what is that*/
+}
+
+/*hidden menu*/
+.hidden-menu{
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    height: 100vh; /*??*/
+    background: #dcdcdc;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.25);
+    z-index: 20;
+    transition: left 0.6s ease;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    padding-top: 40px;
+}
+
+.hidden-menu .close{
+    align-self: flex-end;
+    margin: 10px 20px 30px 0;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.hidden-menu h2{
+    font-family: "Inter", sans-serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color:#111;
+}
+
+.hidden-menu ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.hidden-menu li{
+    margin: 20px 0;
+}
+
+.hidden-menu a{
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    color:#111;
+    transition: color 0.3s ease;
+}
+
+.hidden-menu a:hover{
+    color:#555;
+}
+
+/*slider*/
+.slider-container {
+    position: relative;
+    width: 90%;
+    margin: 40px auto;
+    
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.6s ease;
+    justify-content: flex-start;
+        
+}
+
+.slide {
+    flex: 0 0 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.slide img {
+    width: auto;
+    height: 150px;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* <- ->*/
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    color: #000;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+
+    /* == щоб не розтягувало стрілки == */
+    display: flex; /* ключ! */
+    align-items: center; /* вертикальне вирівнювання */
+    justify-content: center;    /* горизонтальне вирівнювання */
+    padding: 0;    /* прибрати будь-який внутрішній відступ */
+
+        
+}
+
+.prev:hover,
+.next:hover {
+    color: #777;
+}
+
+.prev {
+    left: -50px;
+}
+
+.next {
+    right: -50px;
+}
+
+
+

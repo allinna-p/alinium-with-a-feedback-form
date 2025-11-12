@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alinium - welcome page</title>
+        <link href="https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Forum&family=Imbue:opsz,wght@10..100,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Forum&family=Imbue:opsz,wght@10..100,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+
+<body>
+
+<header>
+    <div class="top-bar">
+        <h1 class="logo">Alinium</h1>
+    </div>
+    <section class="hero">
+    <div class="hero-container">
+        <h2 class="subtitle">A DIGITAL ART GALLERY</h2>
+        <p class="tagline">Exploring emotion through color, texture, and silence.</p>
+    </div>
+  </section>  
+
+  <div class="show-menu">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+  <div class="hidden-menu">
+    <div class="close">
+        <i class="fa-regular fa-circle-xmark"></i>
+    </div>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="index.html">Main</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+</header>
+
+    <section class="gallery">
+        <div class="slider-container">
+            <button class="prev" onclick="prevSlide()">&#10094;</button>
+
+            <div class="slider-track">
+                <div class="slide">
+                    <img src="images/The_Kiss-Klimt.jpg" alt="The Kiss">
+                    
+                </div>
+
+                <div class="slide">
+                    <img src="images/monet.jpg" alt="The Persistence of Memory by Salvador Dali">
+                </div>
+
+                <div class="slide">
+                    <img src="images/van-gogh.jpg" alt="The Persistence of Memory by Salvador Dali">
+                </div>
+
+                <div class="slide">
+                    <img src="images/mona-lisa.jpg" alt="The Persistence of Memory by Salvador Dali">
+                </div>
+            
+                <div class="slide">
+                    <img src="images/Girl_with_a_Pearl_Earring.jpg" alt="Girl with a Pearl Earring">
+                </div>
+                
+                <div class="slide">
+                    <img src="images/skream_munch.jpg" alt="The Scream">
+                </div>
+                
+                <div class="slide">
+                    <img src="images/dali.jpg" alt="The Persistence of Memory by Salvador Dali">
+                </div>
+                    
+                </div>
+            <button class="next" onclick="nextSlide()">&#10095;</button>
+
+        </div>
+    </section>
+    <section class="intro">
+        <p><strong><em>Alinium is a digital gallery and art journal curated by Alina.</em><br>
+        It brings together timeless classics and emerging voices in visual art.</strong></p>
+    </section>
+    <section class="featured">
+        <h2>Featured Stories</h2>
+        <div class="stories">
+        <a href="the-shape-of-light.html"><em>The Shape<br>of Light</em></a>
+            <a href="modern-artist.html"><em>Inside the<br>Mind of the<br>Modern Artist</em></a>
+            <a href="color-and-memory.html"><em>Color and<br>Memory</em></a>
+        </div>
+    </section>
+    <section class="editor-note">
+        <h2>Editor's Note</h2>
+        <p>
+            Art has always been a mirror — not of reality, but of the quiet worlds we build within ourselves. Each piece you’ll find here carries a fragment of emotion, a trace of thought, and a rhythm of silence.
+        </p>
+        <p><em>Alinium</em> is not just a gallery; it’s a space where observation turns into reflection — and reflection becomes creation.
+        </p>
+    </section>
+    <section class="visual-highlights">
+        <h2>Visual Highlights</h2>
+
+        <!-- Gejrges Ch Rob-->
+         <div class="artist-row">
+            <div class="art">
+                <img src="images/robin1.jpg" alt="Bords de L’Yonne, Printemps">
+                <p><a href="https://www.gladwellpatterson.com/product-page/bords-de-l-yonne-printemps" target="_blank"><em>Bords de L’Yonne, Printemps</em></a></p>
+            </div>
+
+            <div class="artist-name">
+                <p>GEORGES CHARLES ROBIN</p>
+              </div>
+
+            <div class="art">
+                <img src="images/robin2.jpg" alt="Calvignac et le Lot">
+                <p><a href="https://www.gladwellpatterson.com/product-page/georges-charles-robin-calvignac-et-le-lot-1" target="_blank"><em>Calvignac et le Lot</em></a></p>
+            </div>
+        </div>
+
+        <!-- Nikki Wheeler-->
+         <div class="artist-row">
+            <div class="art">
+                <img src="images/wheeler1.jpg" alt="Beach Huts and Benches">
+                <p><a href="https://artwork500.co.uk/product/beach-huts-and-benches/" target="_blank"><em>Beach Huts and Benches</em></a></p>
+            </div>
+
+            <div class="artist-name">
+                <p>NIKKI WHEELER</p>
+              </div>
+
+            <div class="art">
+                <img src="images/wheeler2.jpg" alt="Frosty Fishermens’ Cottages">
+                <p><a href="https://artwork500.co.uk/product/frosty-fishermens-cottages/" target="_blank"><em>Frosty Fishermens’ Cottages</em></a></p>
+            </div>
+        </div>
+
+        <!-- John Halliday-->
+         <div class="artist-row">
+            <div class="art">
+                <img src="images/halliday1.jpg" alt="Distant Hills">
+                <p><a href="https://artwork500.co.uk/product/distant-hills/" target="_blank"><em>Distant Hills</em></a></p>
+            </div>
+
+            <div class="artist-name">
+                <p>JOHN HALLIDAY</p>
+              </div>
+
+            <div class="art">
+                <img src="images/halliday2.jpg" alt="North Coast Breakers">
+                <p><a href="https://artwork500.co.uk/product/north-coast-breakers/" target="_blank"><em>North Coast Breakers</em></a></p>
+            </div>
+        </div>
+       
+    </section>
+<!-- 
+    <section class="subscribe-section">
+        <p class="subscribe-text"> <em>New art, words, and inspiration — once in a while. Join the Alinium mailing list to stay inspired.</em></p>
+        
+        <form class="subscribe-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </section>
+ -->   
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p class="subscribe-text"> <em>New art, words, and inspiration — once in a while. Join the Alinium mailing list to stay inspired.</em></p>
+    <form id="contactForm" novalidate>
+        <div class="form-group">
+            <input type="text" id="firstName" name="firstName" placeholder="Enter your first name">
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="lastName" name="lastName" placeholder="Enter your last name">
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="email" name="email" placeholder="example@mail.com">
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="phone" name="phone" placeholder="+380XXXXXXXXX or 0XXXXXXXXX">
+        </div>
+
+        <div class="form-group">
+            <textarea id="comment" name="comment" placeholder="Your comment..."></textarea>
+        </div>
+
+        <button type="submit">Send</button>
+        <ul id="errorMessages"></ul>
+    </form>
+</section>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">Alinium</h2>
+            <p>© 2025 Alinium — a space for art, reflection, and quiet emotion.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
